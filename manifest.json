@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "version": "17c476316190",
+  "updated": "2026-12-05T14:07:37Z",
+  "packs": [
+    {
+      "id": "a2",
+      "level": "A2",
+      "file": "packs/a2.json",
+      "count": 181,
+      "hash": "ba6e97f7f3a1"
+    },
+    {
+      "id": "b1",
+      "level": "B1",
+      "file": "packs/b1.json",
+      "count": 231,
+      "hash": "dc928fd9336f"
+    },
+    {
+      "id": "b2",
+      "level": "B2",
+      "file": "packs/b2.json",
+      "count": 283,
+      "hash": "54fd78d9a874"
+    },
+    {
+      "id": "c1",
+      "level": "C1",
+      "file": "packs/c1.json",
+      "count": 250,
+      "hash": "81ff259ab4f1"
+    }
+  ]
+}
